@@ -4,6 +4,7 @@
 
 ## 회사명 자동 완성
 입력한 텍스트로 매치가 되는 회사명을 모두 검색
+특수문자 검색 기능을 하기 위해서는 Query문은 Urlencode 처리가 되어야 함
 
 [Request]
 > ``` [GET]  http://{host}:{port}/company/autocomplete?input={text} ```
@@ -42,6 +43,8 @@ content-type: application/json
 ***
 ## 태그명으로 회사 검색
 완전히 일치하는 태그명으로만 검색이 됨
+특수문자 검색 기능을 하기 위해서는 Query문은 Urlencode 처리가 되어야 함
+
 [Request]
 > ``` [GET]  http://{host}:{port}/company/tag?input={text} ```
 
